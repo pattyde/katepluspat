@@ -1,8 +1,6 @@
 ---
 title: "With Just An Oar, A Machete And Our Two Week Program..."
-subtitle: "You too can learn boat motor repair*!
-
-*Fees and conditions apply"
+subtitle: "You too can learn boat motor repair*! *Fees and conditions apply"
 date: "2014-06-27"
 author: "katepluspat"
 trip: "honeymoon"
