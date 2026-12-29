@@ -2,6 +2,8 @@ export const CITY_COORDS: Record<string, [number, number]> = {
   // Australia
   'Adelaide':        [-34.93,  138.60],
   'Canberra':        [-35.28,  149.13],
+  'Geelong':         [-38.15,  144.36],
+  'Devonport':       [-41.18,  146.35],
   'Sydney':          [-33.87,  151.21],
   // Singapore
   'Singapore':       [  1.35,  103.82],
