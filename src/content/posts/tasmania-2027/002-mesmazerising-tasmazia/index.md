@@ -5,7 +5,7 @@ date: 2026-12-28
 author: katepluspat
 trip: tasmania-2027
 country: Australia
-city: "Devonport"
+city: "Devonport to Staverton"
 tags: []
 
 ---

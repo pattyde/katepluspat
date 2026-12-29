@@ -2,6 +2,15 @@
 
 Travel blog for Kate and Pat. Built with [Astro](https://astro.build), deployed to GitHub Pages.
 
+## To do
+
+- [ ] **Make driving legs on the trip maps follow roads** instead of straight lines.
+  - Preferred approach: a script fetches each new drive's path once (for example from [OSRM](https://project-osrm.org/)) and saves it in the repo, rather than fetching in visitors' browsers.
+  - Start with the Tasmania trip and check the lines before doing older trips.
+  - The router picks its own route, so detours may need extra waypoints, ideally without a marker.
+  - Consider using road distance for the map's total.
+  - Leave ferries and flights as they are.
+
 ---
 
 ## First-time setup (Windows)

@@ -5,7 +5,7 @@ date: 2026-12-27
 author: katepluspat
 trip: tasmania-2027
 country: Australia
-city: "Geelong"
+city: "Canberra to Geelong"
 tags: []
 
 ---

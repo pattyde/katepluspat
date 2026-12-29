@@ -4,6 +4,13 @@ export const CITY_COORDS: Record<string, [number, number]> = {
   'Canberra':        [-35.28,  149.13],
   'Geelong':         [-38.15,  144.36],
   'Devonport':       [-41.18,  146.35],
+  'Yackandandah':    [-36.31,  146.84],
+  'Latrobe':         [-41.23,  146.41],
+  'Aberdeen':        [-41.25,  146.33],
+  'Sheffield':       [-41.38,  146.33],
+  'Promised Land':   [-41.43,  146.21],
+  'Staverton':       [-41.44,  146.19],
+  'Cradle Mountain': [-41.64,  145.94],
   'Sydney':          [-33.87,  151.21],
   // Singapore
   'Singapore':       [  1.35,  103.82],

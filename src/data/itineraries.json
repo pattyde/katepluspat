@@ -136,17 +136,81 @@
           "stop": 2,
           "date_start": "2026-12-27",
           "date_end": "2026-12-27",
-          "city": "Geelong",
+          "city": "Yackandandah",
           "country": "Australia",
           "transport": "drive"
         },
         {
           "stop": 3,
+          "date_start": "2026-12-27",
+          "date_end": "2026-12-27",
+          "city": "Geelong",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 4,
           "date_start": "2026-12-28",
           "date_end": "2026-12-28",
           "city": "Devonport",
           "country": "Australia",
           "transport": "ferry"
+        },
+        {
+          "stop": 5,
+          "date_start": "2026-12-28",
+          "date_end": "2026-12-28",
+          "city": "Latrobe",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 6,
+          "date_start": "2026-12-28",
+          "date_end": "2026-12-28",
+          "city": "Aberdeen",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 7,
+          "date_start": "2026-12-28",
+          "date_end": "2026-12-28",
+          "city": "Sheffield",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 8,
+          "date_start": "2026-12-28",
+          "date_end": "2026-12-28",
+          "city": "Promised Land",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 9,
+          "date_start": "2026-12-28",
+          "date_end": "2026-12-29",
+          "city": "Staverton",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 10,
+          "date_start": "2026-12-29",
+          "date_end": "2026-12-29",
+          "city": "Cradle Mountain",
+          "country": "Australia",
+          "transport": "drive"
+        },
+        {
+          "stop": 11,
+          "date_start": "2026-12-29",
+          "date_end": "2026-12-29",
+          "city": "Staverton",
+          "country": "Australia",
+          "transport": "drive"
         }
       ]
     }
