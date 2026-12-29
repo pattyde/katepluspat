@@ -1,5 +1,5 @@
 ---
-title: "Mes-maze-rising Tasmazia"
+title: "Mazemerising Tasmazia"
 subtitle: "And additional non-pun related trauma for Margot"
 date: 2026-12-28
 author: katepluspat
