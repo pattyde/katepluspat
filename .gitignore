@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# full-size photos kept by scripts/shrink-images.mjs
+.originals/

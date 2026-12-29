@@ -1,0 +1,3 @@
+#!/bin/sh
+# Shrinks staged photos before they are committed.
+exec node scripts/shrink-images.mjs --staged

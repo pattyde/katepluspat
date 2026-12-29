@@ -203,6 +203,13 @@ src/content/posts/europe-2024/028-palaces-and-pastries/
 
 You can do this by dragging and dropping files in VS Code's file explorer on the left.
 
+Photos are shrunk automatically when you commit: anything over 2400 pixels on the long edge is resized, and camera metadata (including GPS location) is removed from resaved photos. Full-size copies are kept in `.originals/` on your computer only.
+
+Run `npm install` once on each computer to switch this on. To shrink photos without committing, run `npm run shrink`.
+
+- **HEIC photos are not shrunk.** You'll see a warning, but the commit still goes through, so export them as JPEG before adding them.
+- **Skipping the hook:** if it ever gets in your way, `git commit --no-verify` commits without running it.
+
 ### Step 4 — Reference images in the post body
 
 In the body of `index.md` (below the second `---`), add images like this:
