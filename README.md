@@ -174,11 +174,9 @@ date: 2025-01-18
 author: katepluspat
 trip: europe-2024
 country: Malaysia
-city: Kuala Lumpur
+city: "Kuala Lumpur"
 tags: []
-images:
-  - path: "./images/photo.jpg"
-    caption: "Optional caption"
+
 ---
 
 Post body goes here...
