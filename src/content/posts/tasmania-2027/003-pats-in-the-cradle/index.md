@@ -52,9 +52,9 @@ The 3km stair climb to the summit was almost too much for both girls until the l
 
 ![](./images/03_07.jpeg)
 
-*Literally vertical, see the people a few steps ahead of Vi*
+*Near vertical, see the people a few steps ahead of Vi*
 
-Finally at the top, we found a good spot to sit, unpacked our sandwiches, and enjoy lunch. Before leaving the top, we each picked a rock to add to the cairn. Incidentally, some of the trail we walked today is part of the Overland Track, which is on both of our bucket lists. 
+Finally at the top, we found a good spot to sit, unpacked our sandwiches, and enjoyed lunch. Before leaving the top, we each picked a rock to add to the cairn. Incidentally, some of the trail we walked today is part of the Overland Track, which is on both of our bucket lists. 
 
 ![](./images/03_08.jpeg)
 
